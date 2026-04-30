@@ -1,0 +1,1346 @@
+  /* Reset */
+body {
+    margin: 0;
+    font-family: "Segoe UI", Roboto, Arial, sans-serif;
+    background-color: #f9f9f9;
+    color: #333;
+}
+
+/* Header */
+.main-header {
+    background-color: #0056b3;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 60px;
+    box-shadow:  1px rgba(0,0,0,0.1);
+}
+
+.main-header .logo h1 {
+    font-size: 24px;
+    font-weight: 700;
+    margin: 0;
+    text-align: center;
+}
+
+.nav-links .login-btn {
+    background: white;
+    color: #0056b3;
+    padding: 8px 18px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.nav-links .login-btn:hover {
+    background-color: #e6efff;
+}
+.login-link {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    margin-top: 5px;
+    display: inline-block;
+}
+
+.login-link:hover {
+    text-decoration: underline;
+}
+
+
+
+/* Hero Section */
+.hero {
+    background: linear-gradient(to right, #e3f2fd, #bbdefb);
+    text-align: center;
+    padding: 90px 30px;
+}
+
+.hero h2 {
+    font-size: 36px;
+    font-weight: 700;
+    color: #004085;
+}
+
+.hero p {
+    font-size: 18px;
+    max-width: 700px;
+    margin: 15px auto;
+    color: #333;
+}
+
+.hero-btn {
+    display: inline-block;
+    background-color: #0056b3;
+    color: white;
+    padding: 12px 28px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 16px;
+    margin-top: 20px;
+}
+
+.hero-btn:hover {
+    background-color: #003f87;
+}
+
+/* About Section */
+.about {
+    background: white;
+    padding: 60px 100px;
+    text-align: center;
+}
+
+.about h2 {
+    font-size: 28px;
+    color: #0056b3;
+    margin-bottom: 20px;
+}
+
+.about p {
+    font-size: 17px;
+    line-height: 1.6;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+/* Services Section */
+.services {
+    background-color: #f1f5ff;
+    padding: 60px 100px;
+    text-align: center;
+}
+
+.services h2 {
+    font-size: 28px;
+    color: #0056b3;
+    margin-bottom: 40px;
+}
+
+.service-boxes {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.service {
+    background: white;
+    border-radius: 10px;
+    padding: 25px;
+    width: 280px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+}
+
+.service:hover {
+    transform: translateY(-5px);
+}
+
+.service h3 {
+    color: #003f87;
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.service p {
+    font-size: 15px;
+    color: #555;
+}
+
+/* Footer */
+footer {
+    background-color: #003f87;
+    color: white;
+    text-align: center;
+    padding: 15px 0;
+    margin-top: 40px;
+}
+/* === Doctors Page Styling === */
+
+body {
+    background-color: #f3f6fa;
+    font-family: "Segoe UI", Roboto, Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+/* Page Title */
+h1 {
+    color: #004085;
+    text-align: center;
+    font-size: 36px;
+    font-weight: 700;
+    margin-top: 60px;
+    margin-bottom: 40px;
+}
+
+/* Doctors Grid Layout */
+.doctors-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    padding: 0 60px 60px;
+}
+
+/* Doctor Card */
+.doctor-card {
+    background-color: #ffffff;
+    border-radius: 12px;
+    width: 320px;
+    padding: 25px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    text-align: center;
+    border-top: 5px solid #007bff;
+}
+
+.doctor-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.12);
+}
+
+/* Doctor Name */
+.doctor-card h3 {
+    margin: 10px 0 5px;
+    color: #003f87;
+    font-size: 22px;
+    font-weight: 700;
+}
+
+/* Specialty */
+.specialty {
+    font-size: 16px;
+    font-style: italic;
+    color: #007bff;
+    margin-bottom: 8px;
+}
+
+/* Degree */
+.degree {
+    font-size: 15px;
+    color: #555;
+    font-weight: 600;
+}
+
+/* Appointment Button */
+.appointment-link {
+    display: inline-block;
+    background-color: #0056b3;
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: 600;
+    padding: 14px 30px;
+    border-radius: 8px;
+    box-shadow: 0 6px 15px rgba(0, 86, 179, 0.4);
+    transition: all 0.3s ease;
+    margin: 40px auto;
+    display: block;
+    text-align: center;
+    width: 250px;
+}
+
+.appointment-link:hover {
+    background-color: #003f87;
+    box-shadow: 0 8px 20px rgba(0, 63, 135, 0.6);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    h1 {
+        font-size: 30px;
+        margin-top: 40px;
+    }
+
+    .doctor-card {
+        width: 90%;
+    }
+
+    .appointment-link {
+        width: 80%;
+    }
+}
+/* === Appointment Booking Page === */
+
+body {
+    background-color: #f3f6fa;
+    font-family: "Segoe UI", Roboto, Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+/* Page Title */
+h2 {
+    text-align: center;
+    font-size: 32px;
+    color: #004085;
+    margin-top: 60px;
+    margin-bottom: 30px;
+    font-weight: 700;
+}
+
+/* Appointment Form Container */
+form {
+    background: #ffffff;
+    width: 420px;
+    margin: 0 auto 80px;
+    padding: 35px 40px;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+    border-top: 5px solid #007bff;
+}
+
+/* Input Fields */
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 12px 14px;
+    margin-bottom: 18px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 1rem;
+    box-sizing: border-box;
+    transition: all 0.3s ease;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    border-color: #007bff;
+    box-shadow: 0 0 6px rgba(0, 123, 255, 0.2);
+    outline: none;
+}
+
+/* Labels */
+label {
+    display: block;
+    font-weight: 600;
+    color: #333;
+    margin-bottom: 6px;
+}
+
+/* Submit Button */
+button {
+    width: 100%;
+    padding: 14px 0;
+    background-color: #007bff;
+    color: #fff;
+    font-size: 1.05rem;
+    font-weight: 700;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 6px 15px rgba(0, 123, 255, 0.4);
+}
+
+button:hover {
+    background-color: #0056b3;
+    box-shadow: 0 8px 20px rgba(0, 86, 179, 0.5);
+}
+
+/* Success & Error Messages */
+.message {
+    font-weight: bold;
+    margin: 20px auto;
+    padding: 14px;
+    border-radius: 8px;
+    width: 420px;
+    text-align: center;
+    font-size: 1rem;
+}
+
+.message.success {
+    color: #155724;
+    background-color: #d4edda;
+    border: 1px solid #c3e6cb;
+}
+
+.message.error {
+    color: #721c24;
+    background-color: #f8d7da;
+    border: 1px solid #f5c6cb;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    form {
+        width: 90%;
+        padding: 25px;
+    }
+
+    .message {
+        width: 90%;
+    }
+
+    h2 {
+        font-size: 26px;
+        margin-top: 40px;
+    }
+}
+/* === Feedback Page Styling === */
+
+body {
+    background-color: #f3f6fa;
+    font-family: "Segoe UI", Roboto, Arial, sans-serif;
+    margin: 0;
+    padding: 40px 20px;
+}
+
+/* Page Title */
+h2 {
+    color: #004085;
+    text-align: center;
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 30px;
+}
+
+/* Back Link */
+.back-link {
+    display: inline-block;
+    margin: 0 auto 20px;
+    text-decoration: none;
+    color: #007bff;
+    font-weight: bold;
+    font-size: 16px;
+    padding-left: 15px;
+    display: block;
+    max-width: 1200px;
+}
+
+.back-link:hover {
+    color: #0056b3;
+}
+
+/* Feedback Table */
+table {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    border-collapse: collapse;
+    background-color: #ffffff;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+th, td {
+    padding: 14px 20px;
+    border-bottom: 1px solid #e0e0e0;
+    text-align: left;
+    font-size: 15px;
+}
+
+th {
+    background-color: #007bff;
+    color: white;
+    font-weight: 600;
+}
+
+tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+/* No Feedback Message */
+.no-feedback {
+    text-align: center;
+    margin-top: 30px;
+    font-weight: 600;
+    font-size: 18px;
+    color: #555;
+}
+
+/* Responsive Table */
+@media (max-width: 768px) {
+    table, thead, tbody, th, td, tr {
+        display: block;
+    }
+
+    table {
+        box-shadow: none;
+    }
+
+    thead tr {
+        display: none;
+    }
+
+    tr {
+        margin-bottom: 15px;
+        background-color: #fff;
+        border: 1px solid #ccc;
+        border-radius: 6px;
+        padding: 12px;
+    }
+
+    td {
+        border: none;
+        padding: 10px 15px;
+        position: relative;
+    }
+
+    td::before {
+        content: attr(data-label);
+        position: absolute;
+        left: 15px;
+        top: 10px;
+        font-weight: bold;
+        color: #333;
+    }
+}
+/* === User Registration Page Styling === */
+
+.registration-container {
+    max-width: 500px;
+    margin: 60px auto;
+    padding: 30px;
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+.registration-container h2 {
+    text-align: center;
+    color: #004085;
+    font-size: 30px;
+    margin-bottom: 30px;
+    font-weight: 700;
+}
+
+.registration-container label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: #333;
+}
+
+.registration-container input[type="text"],
+.registration-container input[type="email"],
+.registration-container input[type="password"] {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 16px;
+    transition: border-color 0.3s ease;
+}
+
+.registration-container input:focus {
+    border-color: #007bff;
+    outline: none;
+}
+
+.registration-container button {
+    width: 100%;
+    background-color: #007bff;
+    color: white;
+    padding: 14px;
+    font-size: 16px;
+    font-weight: 600;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.registration-container button:hover {
+    background-color: #0056b3;
+}
+
+.registration-container p {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 16px;
+    color: green;
+}
+/* === Doctor Management Page Styling === */
+
+body {
+    background-color: #f3f6fa;
+    font-family: "Segoe UI", Roboto, Arial, sans-serif;
+    margin: 0;
+    padding: 40px 20px;
+}
+
+/* Page Heading */
+h2 {
+    text-align: center;
+    color: #004085;
+    font-size: 30px;
+    font-weight: 700;
+    margin-bottom: 30px;
+}
+
+/* Success/Error Message */
+.message {
+    max-width: 700px;
+    margin: 20px auto;
+    padding: 15px 20px;
+    background-color: #e0f8e9;
+    color: #256029;
+    border: 1px solid #b5e2c2;
+    border-radius: 6px;
+    font-weight: 600;
+    text-align: center;
+}
+
+/* Add Doctor Form */
+form {
+    max-width: 500px;
+    margin: 0 auto 40px;
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+form label {
+    font-weight: 600;
+    display: block;
+    margin-bottom: 6px;
+    color: #333;
+}
+
+form input[type="text"] {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 16px;
+    box-sizing: border-box;
+}
+
+form button,
+.delete-btn {
+    padding: 12px 20px;
+    font-size: 16px;
+    font-weight: 600;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+form button {
+    background-color: #007bff;
+    color: white;
+}
+
+form button:hover {
+    background-color: #0056b3;
+}
+
+.delete-btn {
+    background-color: #e74c3c;
+    color: white;
+}
+
+.delete-btn:hover {
+    background-color: #c0392b;
+}
+
+/* Feedback Button */
+.feedback-btn {
+    display: inline-block;
+    margin-top: 15px;
+    text-align: center;
+    padding: 12px 20px;
+    background-color: #17a2b8;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: 600;
+    transition: background-color 0.3s ease;
+}
+
+.feedback-btn:hover {
+    background-color: #138496;
+}
+
+/* Doctors Table */
+/* === Doctor Management / CRUD Page Styling === */
+
+/* Body & Layout */
+body {
+    background-color: #f3f6fa;
+    font-family: "Segoe UI", Roboto, Arial, sans-serif;
+    margin: 0;
+    padding: 40px 20px;
+    color: #333;
+}
+
+/* Page Heading */
+h2 {
+    text-align: center;
+    color: #004085;
+    font-size: 30px;
+    font-weight: 700;
+    margin-bottom: 30px;
+}
+
+/* Message Box (Success / Error) */
+.message {
+    max-width: 700px;
+    margin: 20px auto;
+    padding: 15px 20px;
+    background-color: #e0f8e9;
+    color: #256029;
+    border: 1px solid #b5e2c2;
+    border-radius: 6px;
+    font-weight: 600;
+    text-align: center;
+}
+
+/* Add Doctor / Insert Form */
+form {
+    max-width: 500px;
+    margin: 0 auto 40px;
+    background-color: #ffffff;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+form label {
+    font-weight: 600;
+    display: block;
+    margin-bottom: 6px;
+    color: #333;
+}
+
+form input[type="text"] {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 16px;
+    box-sizing: border-box;
+}
+
+/* Buttons in Form */
+form button {
+    background-color: #007bff;
+    color: white;
+    padding: 12px 20px;
+    font-size: 16px;
+    font-weight: 600;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+form button:hover {
+    background-color: #0056b3;
+}
+
+/* Delete Button Style */
+.delete-btn {
+  background-color: #e74c3c; /* Red */
+  color: white;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  display: inline-block;
+}
+
+.delete-btn:hover {
+  background-color: #c0392b;
+}
+.action-buttons {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap; /* Ensures it wraps if space is too small */
+}
+
+
+
+/* Feedback / navigation link in that page */
+.feedback-btn {
+    display: inline-block;
+    margin-top: 15px;
+    text-align: center;
+    padding: 12px 20px;
+    background-color: #17a2b8;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: 600;
+    transition: background-color 0.3s ease;
+}
+
+.feedback-btn:hover {
+    background-color: #138496;
+}
+
+/* Table for Showing Doctors List */
+table {
+    border-collapse: collapse;
+    width: 100%;
+    max-width: 1000px;
+    margin: 0 auto 40px;
+    background-color: #ffffff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+th, td {
+    padding: 14px 20px;
+    text-align: left;
+    border-bottom: 1px solid #e0e0e0;
+    font-size: 15px;
+    vertical-align: middle;
+}
+
+th {
+    background-color: #007bff;
+    color: white;
+    font-weight: 600;
+}
+
+/* Editing row fields */
+.edit-form input[type="text"] {
+    width: 90%;
+    padding: 8px;
+    font-size: 15px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    margin-bottom: 0;
+}
+
+.edit-form button {
+    margin-top: 8px;
+    padding: 8px 14px;
+    font-size: 14px;
+}
+
+/* Container for action buttons (Update + Delete) */
+.action-buttons {
+    white-space: nowrap;
+}
+
+.action-buttons form {
+    display: inline-block;
+    margin-right: 8px;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    form, table {
+        width: 100%;
+    }
+
+    .edit-form input[type="text"] {
+        width: 100%;
+    }
+
+    table, thead, tbody, th, td, tr {
+        display: block;
+    }
+
+    thead {
+        display: none;
+    }
+
+    tr {
+        margin-bottom: 20px;
+        padding: 15px;
+        background-color: #fff;
+        border: 1px solid #ccc;
+        border-radius: 6px;
+    }
+
+    td {
+        border: none;
+        padding: 10px 15px;
+        position: relative;
+    }
+
+    td::before {
+        content: attr(data-label);
+        position: absolute;
+        left: 15px;
+        top: 10px;
+        font-weight: bold;
+        color: #333;
+    }
+}
+
+
+
+/* Action Buttons Container */
+.action-buttons {
+    white-space: nowrap;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    form, table {
+        width: 100%;
+    }
+
+    .edit-form input[type="text"] {
+        width: 100%;
+    }
+
+    table, thead, tbody, th, td, tr {
+        display: block;
+    }
+
+    thead {
+        display: none;
+    }
+
+    tr {
+        margin-bottom: 20px;
+        padding: 15px;
+        background-color: #fff;
+        border: 1px solid #ccc;
+        border-radius: 6px;
+    }
+
+    td {
+        border: none;
+        padding: 10px 15px;
+        position: relative;
+    }
+
+    td::before {
+        content: attr(data-label);
+        position: absolute;
+        left: 15px;
+        top: 10px;
+        font-weight: bold;
+        color: #333;
+    }
+}
+.action-buttons form {
+    display: inline-block;
+    margin-right: 8px;
+}
+
+.delete-btn {
+    background-color: #e74c3c;
+    color: white;
+    padding: 8px 14px;
+    border: none;
+    border-radius: 4px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.delete-btn:hover {
+    background-color: #c0392b;
+}
+/* === Global Reset & Layout === */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #f0f4f8;
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+}
+
+header {
+    background-color: #007acc;
+    width: 100%;
+    padding: 20px 0;
+    color: white;
+    text-align: center;
+    font-size: 2.4rem;
+    font-weight: bold;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    margin-bottom: 30px;
+}
+
+main {
+    max-width: 420px;
+    background: white;
+    padding: 35px 45px;
+    border-radius: 10px;
+    box-shadow: 0 5px 18px rgba(0,0,0,0.1);
+    width: 100%;
+}
+
+h2 {
+    margin-top: 0;
+    color: #333;
+    font-weight: 700;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+p.intro {
+    color: #555;
+    font-size: 1.05rem;
+    line-height: 1.6;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+/* === Form Styles === */
+form label {
+    font-weight: 600;
+    display: block;
+    margin-bottom: 6px;
+    color: #222;
+}
+
+input[type="text"],
+input[type="password"] {
+    width: 100%;
+    padding: 12px 14px;
+    margin-bottom: 25px;
+    border: 1.8px solid #ccc;
+    border-radius: 5px;
+    font-size: 1.05rem;
+    transition: border-color 0.3s;
+}
+
+input[type="text"]:focus,
+input[type="password"]:focus {
+    border-color: #007acc;
+    outline: none;
+}
+
+/* === Button === */
+button {
+    width: 100%;
+    background-color: #007acc;
+    color: white;
+    border: none;
+    padding: 14px;
+    font-size: 1.15rem;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: 700;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: #005f99;
+}
+
+/* === Links Section === */
+.links-container {
+    margin-top: 30px;
+    text-align: center;
+    font-size: 0.95rem;
+    color: #444;
+}
+
+.links-container a {
+    color: #007acc;
+    text-decoration: none;
+    font-weight: 600;
+    margin: 0 12px;
+    transition: color 0.3s ease;
+}
+
+.links-container a:hover {
+    color: #005f99;
+    text-decoration: underline;
+}
+
+/* === Footer === */
+footer {
+    margin-top: auto;
+    padding: 18px 0;
+    color: #777;
+    font-size: 0.9rem;
+    width: 100%;
+    text-align: center;
+}
+/* ===== Admin & User Login/Register Forms ===== */
+.container {
+    max-width: 400px;
+    background: #fff;
+    margin: 100px auto;
+    padding: 100px;
+    border-radius: 2px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.1);
+}
+
+h2 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 25px;
+    font-size: 1.8rem;
+}
+
+label {
+    font-weight: bold;
+    display: block;
+    margin-bottom: 6px;
+    color: #444;
+}
+
+input[type="text"],
+input[type="password"] {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 1rem;
+    box-sizing: border-box;
+    transition: border-color 0.3s ease;
+}
+
+input[type="text"]:focus,
+input[type="password"]:focus {
+    border-color: #007BFF;
+    outline: none;
+}
+
+button {
+    width: 100%;
+    padding: 12px 0;
+    background-color: #007BFF;
+    border: none;
+    color: white;
+    font-weight: bold;
+    font-size: 1rem;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+
+.message {
+    text-align: center;
+    font-weight: bold;
+    margin-top: 15px;
+    color: #d9534f; /* Red for errors */
+}
+
+.register-link {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 0.95rem;
+    color: #333;
+}
+
+.register-link a {
+    color: #007BFF;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+.register-link a:hover {
+    color: #0056b3;
+    text-decoration: underline;
+}
+/* ===== Feedback Table ===== */
+.feedback-container {
+    padding: 30px;
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+    min-height: 100vh;
+}
+
+h2 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 25px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #fff;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.1);
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+th, td {
+    padding: 12px 15px;
+    border: 1px solid #ccc;
+    text-align: left;
+}
+
+th {
+    background-color: #007BFF;
+    color: white;
+}
+
+tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+.no-feedback {
+    text-align: center;
+    margin-top: 20px;
+    font-weight: bold;
+    color: #555;
+}
+
+.back-link {
+    display: inline-block;
+    margin-bottom: 20px;
+    text-decoration: none;
+    color: #007BFF;
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+
+.back-link:hover {
+    color: #0056b3;
+}
+/* Login form styling */
+
+.input-group {
+    position: relative;  /* needed for absolute positioning of icon */
+    margin-bottom: 15px;
+}
+
+.input-group input[type="email"] {
+    width: 100%;
+    padding-left: 35px; /* space for the icon on left */
+    height: 35px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+
+.g-icon {
+    position: absolute;
+    top: 50%;
+    left: 10px;
+    transform: translateY(-50%);
+    width: 25px;
+    height: 10px;
+    background-image: url('images/image.png'); /* Update path as needed */
+    background-size: cover;
+    background-repeat: no-repeat;
+    pointer-events: none;
+}
+
+
+
+/* Password field styling */
+.login-form input[type="password"] {
+    width: 100%;
+    padding: 10px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+/* Submit button */
+.login-form button {
+    width: 100%;
+    padding: 10px;
+    background-color: #0056b3;
+    color: white;
+    font-size: 16px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.login-form button:hover {
+    background-color: #004090;
+}
+.hero {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 60px 0;
+    background-color: #f0f6ff;
+}
+
+.hero-content {
+    position: relative;
+    background: rgba(255, 255, 255, 0.85);
+    text-align: center;
+    padding: 60px;
+    border-radius: 10px;
+    width: 70%;
+    max-width: 800px;
+    overflow: none; /* Ensures image stays inside */
+}
+
+/* Add background image behind text inside the box */
+.hero-content::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: url('http://localhost/final/images/doctor.jpg') center/cover no-repeat;
+
+    opacity: 0.25; /* Adjust visibility (0 = hidden, 1 = full visible) */
+    z-index: 0;
+    display: block;
+}
+
+.hero-content h2,
+.hero-content p,
+.hero-content a {
+    position: relative;
+    z-index: 1; /* Ensure text appears above image */
+}
+
+.hero-btn {
+    background-color: #0056b3;
+    color: white;
+    padding: 12px 24px;
+    border-radius: 100px;
+    text-decoration: none;
+    display: inline-block;
+    margin-top: 20px;
+}
+
+.email-container {
+    position: relative;
+    display: inline-block;
+    width: 100%;
+    max-width: 300px; /* optional: controls width */
+}
+
+.email-container input {
+    width: 100%;
+    padding: 10px 10px 10px 40px; /* left padding for icon */
+    box-sizing: border-box;
+    font-size: 16px;
+}
+
+.g-icon {
+    position: absolute;
+    left: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 20px;
+    height: 20px;
+    pointer-events: none; /* prevents blocking clicks in input */
+    opacity: 0.7;
+}
